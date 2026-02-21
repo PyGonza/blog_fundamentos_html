@@ -1,0 +1,18 @@
+/* selector por etiquetas */
+header h1 {
+    color: blueviolet;
+}
+
+article h2 {
+    color: red;
+}
+
+/* selector por clases */
+.subtitulo {
+    color: blue;
+}
+
+/* selector por id */
+#pie-pagina {
+    color: brown;
+}
